@@ -16,8 +16,8 @@ compresenza**, e trovare al volo l'orario di un collega.
 
 - **Online:** https://orario.nuovadidattica.eu
 - **Repo:** https://github.com/arstantra/orario_scuola — pubblico, branch `main`
-- **Repo locale:** `...\Area_Istruzione\AA 2026 - 2027\040_Orario scolastico\orario_scuola\`
-- **Fuori dal repo,** nella cartella superiore: `tabelloni/` (ogni Excel ricevuto, datato, mai sovrascritto),
+- **Repo locale:** `...\Area_Istruzione\2026 - 2027\040_Orario scolastico\output\orario.nuovadidattica.eu\`
+- **Fuori dal repo,** in `assets/` del progetto: `tabelloni/` (ogni Excel ricevuto, datato, mai sovrascritto),
   `backup/` (backup JSON esportati) e `dati-originali.json`
 
 ## 2. Vincoli di progetto (da rispettare in ogni modifica)

@@ -24,7 +24,7 @@ robots.txt      niente indicizzazione
 ```
 
 I dati in chiaro (`dati-originali.json`, i backup esportati dall'app) **non stanno nel repo**:
-sono nella cartella superiore e sono elencati in `.gitignore`.
+sono in `assets/` del progetto (`../../assets/`) e sono elencati in `.gitignore`.
 
 ## Sicurezza dei dati
 
@@ -38,7 +38,7 @@ in chiaro con `cifra.html`.
 
 Il tabellone della scuola è la fonte di verità della griglia.
 
-1. Salva il file in `../tabelloni/` con la data davanti (`2026-09-29_ORARIO....xlsx`). Non sovrascrivere mai
+1. Salva il file in `../../assets/tabelloni/` con la data davanti (`2026-09-29_ORARIO....xlsx`). Non sovrascrivere mai
    i tabelloni vecchi.
 2. Apri `cifra.html` da questa cartella (doppio clic, lavora offline). Nella sezione **1** scegli l'Excel,
    scrivi la passphrase di sempre e premi il pulsante. La pagina ti dice quante celle sono cambiate, chi è
@@ -59,7 +59,7 @@ anche preso dalla storia di GitHub, e se ne scarica il JSON in chiaro.
   ogni azione che cancella (ripristina, importa JSON, carica nuovo orario, azzera, elimina ora, elimina docente, nuovo orario,
   ripristino). Si tengono le ultime 14.
 - **Fuori dal dispositivo:** *Esporta backup JSON* (la riga dice la data dell'ultimo; diventa arancione
-  dopo 30 giorni). Il file va in `../backup/`.
+  dopo 30 giorni). Il file va in `../../assets/backup/`.
 - **Fuori dall'account Microsoft:** ogni `data-enc.js` pubblicato resta nella storia di GitHub.
 - Se un salvataggio locale non si apre più, l'app non lo sovrascrive: lo mette da parte in
   `orario.tasso.orfano`.
